@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angelo's JavaScript Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Super+Malibu&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div id="question-box" class="box">
+      <p id="question">What comes after H?</p>
+      <div class="options">
+        <button onclick="checkAnswer('G')">G</button>
+        <button onclick="checkAnswer('I')">I</button>
+        <button onclick="checkAnswer('J')">J</button>
+      </div>
+    </div>
+    <div id="follow-up" class="box hidden">
+      <p>Are you I?</p>
+      <div class="options">
+        <button onclick="showFinalMessage()">Yes I!!</button>
+      </div>
+    </div>
+    <div id="final-message" class="box hidden">
+      <p id="final-text">I MISS YOU :></p>
+      <p class="credits">credits to angelo for making this scripts</p>
+    </div>
+    <button id="repeat-button" class="hidden" onclick="repeatFlow()">Repeat</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
